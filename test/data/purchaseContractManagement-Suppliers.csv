@@ -1,0 +1,6 @@
+ID;name;contactEmail;phoneNumber;address;status
+4b887e7b-f96b-48fa-920a-3185c66a9a6f;TechSolutions Inc;contact@techsolutions.com;+1-555-0123;123 Technology Drive, San Francisco, CA 94105;Active
+9b3744f1-fed8-4f41-a468-81bb359ed17f;Global Manufacturing Co;sales@globalmanuf.com;+1-555-0456;456 Industrial Blvd, Detroit, MI 48201;Active
+c66117d7-3fdd-4227-b538-d3d6205db0b5;Office Supplies Plus;orders@officesupplies.com;+1-555-0789;789 Commerce Street, Chicago, IL 60601;Active
+e27de0b2-9ccf-40b4-b08e-6078d96af6f0;Green Energy Systems;info@greenenergy.com;+1-555-0321;321 Renewable Way, Austin, TX 78701;Active
+39194c74-7a6c-4c75-8ea1-df24ea4ce6e8;Logistics Partners Ltd;support@logisticspartners.com;+1-555-0654;654 Transport Avenue, Atlanta, GA 30301;Inactive

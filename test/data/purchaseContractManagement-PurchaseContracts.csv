@@ -1,0 +1,6 @@
+ID;contractNumber;title;description;startDate;endDate;totalContractValue;Currency_code;status;supplier_ID
+0f17dbb3-e5a7-47e6-93a5-e022451e69a1;PC-2024-001;IT Infrastructure Upgrade;Complete upgrade of servers, networking equipment, and workstations;2024-01-15;2024-12-31;250000;USD;Active;4b887e7b-f96b-48fa-920a-3185c66a9a6f
+3d36e1bc-a650-489d-aa22-16edb1311807;PC-2024-002;Manufacturing Equipment Purchase;Industrial machinery and production line equipment;2024-02-01;2025-01-31;500000;USD;Active;9b3744f1-fed8-4f41-a468-81bb359ed17f
+6da3dc7e-1906-4663-bee8-d14572201b36;PC-2024-003;Office Furniture and Supplies;Desk chairs, filing cabinets, and general office supplies;2024-03-01;2024-08-31;75000;USD;Completed;c66117d7-3fdd-4227-b538-d3d6205db0b5
+76336176-cd54-4707-96e6-f2d3e221269f;PC-2024-004;Solar Panel Installation;Solar energy system for corporate headquarters;2024-04-01;2024-10-31;180000;USD;Active;e27de0b2-9ccf-40b4-b08e-6078d96af6f0
+fd59fb8d-d97c-45bd-a793-c588a516f639;PC-2024-005;Warehouse Management System;Software and hardware for inventory management;2024-01-01;2024-06-30;120000;USD;Completed;4b887e7b-f96b-48fa-920a-3185c66a9a6f

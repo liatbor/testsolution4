@@ -1,0 +1,12 @@
+ID;budgetName;targetAmount;Currency_code;spentAmount;budgetCategory;status;purchaseContract_ID
+b674794b-ef17-48c5-b2b7-ea27642d5d9d;Server Hardware;100000;USD;85000;Hardware;Active;0f17dbb3-e5a7-47e6-93a5-e022451e69a1
+06f8a2fa-9067-46b3-a1b2-b690cac76c24;Network Equipment;75000;USD;45000;Hardware;Active;0f17dbb3-e5a7-47e6-93a5-e022451e69a1
+3591db58-6337-44f2-83d7-340c61807646;Workstations;75000;USD;75000;Hardware;Exhausted;0f17dbb3-e5a7-47e6-93a5-e022451e69a1
+6c8f3a0a-9e25-4639-9b1a-d9a370f86ea2;Production Line A;300000;USD;150000;Machinery;Active;3d36e1bc-a650-489d-aa22-16edb1311807
+6a56e31d-0a28-46f7-a659-57e2f0373fda;Quality Control Equipment;200000;USD;80000;Machinery;Active;3d36e1bc-a650-489d-aa22-16edb1311807
+2739615f-05bf-46f4-8779-382b652e1bd8;Executive Furniture;25000;USD;25000;Furniture;Closed;6da3dc7e-1906-4663-bee8-d14572201b36
+0c0521aa-0322-49a8-9e52-7d980f24081e;General Office Supplies;50000;USD;42000;Supplies;Active;6da3dc7e-1906-4663-bee8-d14572201b36
+12582290-f58a-47c9-9c68-052a62acf801;Solar Panels;120000;USD;60000;Equipment;Active;76336176-cd54-4707-96e6-f2d3e221269f
+0d4abef7-e446-4a8b-b9da-7948bc60051a;Installation Services;60000;USD;35000;Services;Active;76336176-cd54-4707-96e6-f2d3e221269f
+7b4617f9-58f8-472a-8c58-e42436dc0688;WMS Software License;80000;USD;80000;Software;Closed;fd59fb8d-d97c-45bd-a793-c588a516f639
+7a133cd4-e012-4db4-8fae-305ed6248b18;Hardware Installation;40000;USD;38000;Services;Active;fd59fb8d-d97c-45bd-a793-c588a516f639
